@@ -1,0 +1,113 @@
+{
+  "spec": {
+    "scenario": "review",
+    "source": "simulation",
+    "subject": "SIM-STORE",
+    "currency": "CNY",
+    "period": [
+      "2026-01-01",
+      "2026-03-31"
+    ],
+    "manifest": {
+      "sales": {
+        "count": 1,
+        "sha256": "6f5ac9a8eb3fff79ac39018c60d277da446638acf0a2dfe20b38cd54a9d48f59"
+      },
+      "refunds": {
+        "count": 1,
+        "sha256": "89a3e62bfd75751aec881c05635b093ffb4c2baee177f41771d09004b602c57a"
+      },
+      "cost": {
+        "count": 1,
+        "sha256": "bdfa3852b1e144b3040546e9872bd50f24ae3fb37686f5e6e5eea1e104c53f86"
+      },
+      "expense": {
+        "count": 1,
+        "sha256": "59ccfb2b2d72771076ec76a1e83bf5ca772c3f1f0684ed3b2438830ccdfaf08b"
+      },
+      "tax": {
+        "count": 1,
+        "sha256": "141fbf89e19bc8820046663af0db0e4892f76d36d4ee11480845655ea90345d1"
+      },
+      "cash_received": {
+        "count": 1,
+        "sha256": "54c829b9bf07b1c5b8b32ee62926049f32b1c631fce750021c615802f1678121"
+      },
+      "cash_refund": {
+        "count": 1,
+        "sha256": "eb964be532a52d2ad14d297135f9ad6b24288efac07c2268129a6606f10ce991"
+      }
+    }
+  },
+  "packets": [
+    {
+      "coverage": [
+        "sales",
+        "refunds",
+        "cost",
+        "expense",
+        "tax",
+        "cash_received",
+        "cash_refund"
+      ],
+      "records": [
+        {
+          "ref": "SIM-sales",
+          "kind": "sales",
+          "day": "2026-03-31",
+          "amount": 200000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-refunds",
+          "kind": "refunds",
+          "day": "2026-03-31",
+          "amount": 5000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-cost",
+          "kind": "cost",
+          "day": "2026-03-31",
+          "amount": 100000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-expense",
+          "kind": "expense",
+          "day": "2026-03-31",
+          "amount": 30000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-tax",
+          "kind": "tax",
+          "day": "2026-03-31",
+          "amount": 5000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-cash_received",
+          "kind": "cash_received",
+          "day": "2026-03-31",
+          "amount": 180000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        },
+        {
+          "ref": "SIM-cash_refund",
+          "kind": "cash_refund",
+          "day": "2026-03-31",
+          "amount": 5000,
+          "subject": "SIM-STORE",
+          "currency": "CNY"
+        }
+      ]
+    }
+  ]
+}
